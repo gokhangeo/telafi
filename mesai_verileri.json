@@ -10940,6 +10940,17 @@
         "fileCount": "1",
         "fenKayitNo": "4291"
       }
+    },
+    {
+      "personnelName": "KAYHAN KARTPAK",
+      "minutes": 240,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "17:00",
+        "endTime": "21:00",
+        "fileCount": "5",
+        "fenKayitNo": "4482ila487"
+      }
     }
   ],
   "2026-11-13": [
@@ -10952,6 +10963,17 @@
         "endTime": "21:00",
         "fileCount": "1",
         "fenKayitNo": "4515-4516-4517-4518"
+      }
+    },
+    {
+      "personnelName": "KAYHAN KARTPAK",
+      "minutes": 180,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "17:00",
+        "endTime": "20:00",
+        "fileCount": "3",
+        "fenKayitNo": "4496ila4498"
       }
     }
   ],
@@ -11013,17 +11035,6 @@
         "endTime": "18:20",
         "fileCount": "1",
         "fenKayitNo": "2282"
-      }
-    },
-    {
-      "personnelName": "MURAT SARI",
-      "minutes": 180,
-      "details": {
-        "fixedSlot": false,
-        "startTime": "17:00",
-        "endTime": "20:00",
-        "fileCount": "4",
-        "fenKayitNo": "4521,4522,4523,4525"
       }
     }
   ],
@@ -11088,6 +11099,17 @@
         "fileCount": "3",
         "fenKayitNo": "4582-4583-4584"
       }
+    },
+    {
+      "personnelName": "KAYHAN KARTPAK",
+      "minutes": 60,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "17:00",
+        "endTime": "18:00",
+        "fileCount": "1",
+        "fenKayitNo": "4574"
+      }
     }
   ],
   "2026-11-23": [
@@ -11101,6 +11123,17 @@
         "fileCount": "1",
         "fenKayitNo": "2156"
       }
+    },
+    {
+      "personnelName": "SERDAR ŞAHİN",
+      "minutes": 90,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "17:00",
+        "endTime": "18:30",
+        "fileCount": "1",
+        "fenKayitNo": "4589"
+      }
     }
   ],
   "2026-11-21": [
@@ -11113,6 +11146,17 @@
         "endTime": "16:30",
         "fileCount": "6",
         "fenKayitNo": "4558,4559,4561,4562,4563,4564"
+      }
+    },
+    {
+      "personnelName": "SERDAR ŞAHİN",
+      "minutes": 240,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "09:00",
+        "endTime": "13:00",
+        "fileCount": "3",
+        "fenKayitNo": "4586-4587-4588"
       }
     }
   ],
@@ -11137,6 +11181,17 @@
         "endTime": "18:00",
         "fileCount": "1",
         "fenKayitNo": "2174"
+      }
+    },
+    {
+      "personnelName": "KAYHAN KARTPAK",
+      "minutes": 60,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "17:00",
+        "endTime": "18:00",
+        "fileCount": "1",
+        "fenKayitNo": "4675"
       }
     }
   ],
