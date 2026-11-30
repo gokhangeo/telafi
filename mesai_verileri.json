@@ -11305,5 +11305,18 @@
         "fenKayitNo": "1800 ila 1804"
       }
     }
+  ],
+  "2026-11-22": [
+    {
+      "personnelName": "SITKI KIZILOLUK",
+      "minutes": 480,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "08:00",
+        "endTime": "16:00",
+        "fileCount": "9",
+        "fenKayitNo": "1919 ila 1927"
+      }
+    }
   ]
 }
