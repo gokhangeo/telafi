@@ -11202,6 +11202,17 @@
         "fileCount": "3",
         "fenKayitNo": "1911 ila 1913"
       }
+    },
+    {
+      "personnelName": "SERDAR ŞAHİN",
+      "minutes": 240,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "17:00",
+        "endTime": "21:00",
+        "fileCount": "2",
+        "fenKayitNo": "4586-4587"
+      }
     }
   ],
   "2026-11-27": [
