@@ -11178,5 +11178,18 @@
         "fenKayitNo": "4525, 4596"
       }
     }
+  ],
+  "2026-11-08": [
+    {
+      "personnelName": "CANER OKAY",
+      "minutes": 420,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "10:00",
+        "endTime": "17:00",
+        "fileCount": "6",
+        "fenKayitNo": "4366-4367-4368-4369-4370-4371"
+      }
+    }
   ]
 }
