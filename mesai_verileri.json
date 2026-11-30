@@ -11014,6 +11014,17 @@
         "fileCount": "1",
         "fenKayitNo": "2282"
       }
+    },
+    {
+      "personnelName": "MURAT SARI",
+      "minutes": 180,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "17:00",
+        "endTime": "20:00",
+        "fileCount": "4",
+        "fenKayitNo": "4521,4522,4523,4525"
+      }
     }
   ],
   "2026-11-11": [
@@ -11090,17 +11101,6 @@
         "fileCount": "1",
         "fenKayitNo": "2156"
       }
-    },
-    {
-      "personnelName": "SERDAR ŞAHİN",
-      "minutes": 90,
-      "details": {
-        "fixedSlot": false,
-        "startTime": "17:00",
-        "endTime": "18:30",
-        "fileCount": "1",
-        "fenKayitNo": "4589"
-      }
     }
   ],
   "2026-11-21": [
@@ -11113,17 +11113,6 @@
         "endTime": "16:30",
         "fileCount": "6",
         "fenKayitNo": "4558,4559,4561,4562,4563,4564"
-      }
-    },
-    {
-      "personnelName": "SERDAR ŞAHİN",
-      "minutes": 240,
-      "details": {
-        "fixedSlot": false,
-        "startTime": "09:00",
-        "endTime": "13:00",
-        "fileCount": "3",
-        "fenKayitNo": "4586-4587-4588"
       }
     }
   ],
