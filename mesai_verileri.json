@@ -11141,5 +11141,18 @@
         "fenKayitNo": "4499"
       }
     }
+  ],
+  "2026-11-28": [
+    {
+      "personnelName": "MEHMET AKDENİZ",
+      "minutes": 360,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "10:00",
+        "endTime": "16:00",
+        "fileCount": "7",
+        "fenKayitNo": "4639-4640-1961-1962--1963-1964-1965-1966"
+      }
+    }
   ]
 }
