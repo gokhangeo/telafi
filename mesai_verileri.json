@@ -10785,6 +10785,17 @@
         "fileCount": "2",
         "fenKayitNo": "3748-3771"
       }
+    },
+    {
+      "personnelName": "MEHMET AKDENİZ",
+      "minutes": 359,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "18:00",
+        "endTime": "23:59",
+        "fileCount": "8",
+        "fenKayitNo": "1796-1797-1798-1799-1816-1817-1824-1825"
+      }
     }
   ],
   "2026-11-04": [
