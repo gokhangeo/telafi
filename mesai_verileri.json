@@ -11103,6 +11103,17 @@
         "fileCount": "6",
         "fenKayitNo": "4558,4559,4561,4562,4563,4564"
       }
+    },
+    {
+      "personnelName": "SERDAR ŞAHİN",
+      "minutes": 240,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "09:00",
+        "endTime": "13:00",
+        "fileCount": "3",
+        "fenKayitNo": "4586-4587-4588"
+      }
     }
   ],
   "2026-11-27": [
