@@ -11178,6 +11178,17 @@
         "fileCount": "1",
         "fenKayitNo": "2156"
       }
+    },
+    {
+      "personnelName": "KAYHAN KARTPAK",
+      "minutes": 180,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "17:00",
+        "endTime": "20:00",
+        "fileCount": "2",
+        "fenKayitNo": "4588-4589"
+      }
     }
   ],
   "2026-11-21": [
