@@ -10940,6 +10940,17 @@
         "fileCount": "1",
         "fenKayitNo": "4291"
       }
+    },
+    {
+      "personnelName": "KAYHAN KARTPAK",
+      "minutes": 240,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "17:00",
+        "endTime": "21:00",
+        "fileCount": "5",
+        "fenKayitNo": "4482ila487"
+      }
     }
   ],
   "2026-11-13": [
@@ -10953,6 +10964,17 @@
         "fileCount": "1",
         "fenKayitNo": "4515-4516-4517-4518"
       }
+    },
+    {
+      "personnelName": "KAYHAN KARTPAK",
+      "minutes": 180,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "17:00",
+        "endTime": "20:00",
+        "fileCount": "3",
+        "fenKayitNo": "4496ila4498"
+      }
     }
   ],
   "2026-11-14": [
@@ -10965,17 +10987,6 @@
         "endTime": "18:00",
         "fileCount": "13",
         "fenKayitNo": "4206  ila 4215 ve 4491 ila 4493"
-      }
-    },
-    {
-      "personnelName": "MEHMET AKDENİZ",
-      "minutes": 120,
-      "details": {
-        "fixedSlot": false,
-        "startTime": "10:00",
-        "endTime": "12:00",
-        "fileCount": "3",
-        "fenKayitNo": "1943-1944-1945"
       }
     }
   ],
@@ -11101,6 +11112,17 @@
         "fileCount": "1",
         "fenKayitNo": "2156"
       }
+    },
+    {
+      "personnelName": "SERDAR ŞAHİN",
+      "minutes": 90,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "17:00",
+        "endTime": "18:30",
+        "fileCount": "1",
+        "fenKayitNo": "4589"
+      }
     }
   ],
   "2026-11-21": [
@@ -11113,6 +11135,17 @@
         "endTime": "16:30",
         "fileCount": "6",
         "fenKayitNo": "4558,4559,4561,4562,4563,4564"
+      }
+    },
+    {
+      "personnelName": "SERDAR ŞAHİN",
+      "minutes": 240,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "09:00",
+        "endTime": "13:00",
+        "fileCount": "3",
+        "fenKayitNo": "4586-4587-4588"
       }
     }
   ],
