@@ -10759,6 +10759,17 @@
         "fileCount": "3",
         "fenKayitNo": "3772-3773-3840"
       }
+    },
+    {
+      "personnelName": "MEHMET AKDENİZ",
+      "minutes": 60,
+      "details": {
+        "fixedSlot": true,
+        "startTime": "17:00",
+        "endTime": "",
+        "fileCount": "1",
+        "fenKayitNo": "1898"
+      }
     }
   ],
   "2026-11-01": [
@@ -10966,6 +10977,17 @@
         "fileCount": "13",
         "fenKayitNo": "4206  ila 4215 ve 4491 ila 4493"
       }
+    },
+    {
+      "personnelName": "MEHMET AKDENİZ",
+      "minutes": 120,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "10:00",
+        "endTime": "12:00",
+        "fileCount": "3",
+        "fenKayitNo": "1943-1944-1945"
+      }
     }
   ],
   "2026-11-16": [
@@ -11013,17 +11035,6 @@
         "endTime": "18:20",
         "fileCount": "1",
         "fenKayitNo": "2282"
-      }
-    },
-    {
-      "personnelName": "MURAT SARI",
-      "minutes": 120,
-      "details": {
-        "fixedSlot": false,
-        "startTime": "17:00",
-        "endTime": "19:00",
-        "fileCount": "3",
-        "fenKayitNo": "4521,4522,4523"
       }
     }
   ],
@@ -11114,6 +11125,17 @@
         "fileCount": "6",
         "fenKayitNo": "4558,4559,4561,4562,4563,4564"
       }
+    },
+    {
+      "personnelName": "MEHMET AKDENİZ",
+      "minutes": 180,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "09:00",
+        "endTime": "12:00",
+        "fileCount": "3",
+        "fenKayitNo": "1946-1947-1948"
+      }
     }
   ],
   "2026-11-27": [
@@ -11137,6 +11159,28 @@
         "endTime": "18:00",
         "fileCount": "1",
         "fenKayitNo": "2174"
+      }
+    },
+    {
+      "personnelName": "MEHMET AKDENİZ",
+      "minutes": 180,
+      "details": {
+        "fixedSlot": true,
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "fileCount": "3",
+        "fenKayitNo": "1899-1900-1949"
+      }
+    },
+    {
+      "personnelName": "MEHMET AKDENİZ",
+      "minutes": 180,
+      "details": {
+        "fixedSlot": true,
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "fileCount": "3",
+        "fenKayitNo": "1899-1900-1949"
       }
     }
   ],
