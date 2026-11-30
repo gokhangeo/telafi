@@ -10966,17 +10966,6 @@
         "fileCount": "13",
         "fenKayitNo": "4206  ila 4215 ve 4491 ila 4493"
       }
-    },
-    {
-      "personnelName": "MEHMET AKDENİZ",
-      "minutes": 120,
-      "details": {
-        "fixedSlot": false,
-        "startTime": "10:00",
-        "endTime": "12:00",
-        "fileCount": "3",
-        "fenKayitNo": "1943-1944-1945"
-      }
     }
   ],
   "2026-11-16": [
@@ -11024,6 +11013,17 @@
         "endTime": "18:20",
         "fileCount": "1",
         "fenKayitNo": "2282"
+      }
+    },
+    {
+      "personnelName": "MURAT SARI",
+      "minutes": 180,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "17:00",
+        "endTime": "20:00",
+        "fileCount": "4",
+        "fenKayitNo": "4521,4522,4523,4525"
       }
     }
   ],
