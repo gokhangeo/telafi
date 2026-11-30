@@ -11014,6 +11014,17 @@
         "fileCount": "1",
         "fenKayitNo": "2282"
       }
+    },
+    {
+      "personnelName": "MURAT SARI",
+      "minutes": 120,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "fileCount": "3",
+        "fenKayitNo": "4521,4522,4523"
+      }
     }
   ],
   "2026-11-11": [
