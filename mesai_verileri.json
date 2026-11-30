@@ -10857,6 +10857,17 @@
         "fileCount": "9",
         "fenKayitNo": "4357-4358-4359-4360-4361-4362-4363-4364-4365"
       }
+    },
+    {
+      "personnelName": "MEHTAP AKDOĞAN",
+      "minutes": 120,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "fileCount": "2",
+        "fenKayitNo": "4359-4363"
+      }
     }
   ],
   "2026-11-09": [
@@ -10952,6 +10963,17 @@
         "endTime": "21:00",
         "fileCount": "1",
         "fenKayitNo": "4515-4516-4517-4518"
+      }
+    },
+    {
+      "personnelName": "MEHTAP AKDOĞAN",
+      "minutes": 60,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "17:00",
+        "endTime": "18:00",
+        "fileCount": "1",
+        "fenKayitNo": "4517"
       }
     }
   ],
