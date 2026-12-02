@@ -10879,6 +10879,17 @@
         "fileCount": "2",
         "fenKayitNo": "4359-4363"
       }
+    },
+    {
+      "personnelName": "HİKMET GÜLCAN",
+      "minutes": 120,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "fileCount": "2",
+        "fenKayitNo": "1893-1894"
+      }
     }
   ],
   "2026-11-09": [
