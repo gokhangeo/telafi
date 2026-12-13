@@ -11559,5 +11559,18 @@
         "fenKayitNo": "4737-4738-4739-4740"
       }
     }
+  ],
+  "2026-12-04": [
+    {
+      "personnelName": "MÜMİN AKDOĞAN",
+      "minutes": 240,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "17:00",
+        "endTime": "21:00",
+        "fileCount": "5",
+        "fenKayitNo": "4741-4742-4743-4744-4745"
+      }
+    }
   ]
 }
