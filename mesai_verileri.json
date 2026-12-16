@@ -11622,5 +11622,18 @@
         "fenKayitNo": "4613"
       }
     }
+  ],
+  "2026-12-16": [
+    {
+      "personnelName": "MURAT AKAYDIN",
+      "minutes": 120,
+      "details": {
+        "fixedSlot": true,
+        "startTime": "17:00",
+        "endTime": "18:00",
+        "fileCount": "2",
+        "fenKayitNo": "2289-2290"
+      }
+    }
   ]
 }
