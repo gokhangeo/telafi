@@ -11647,6 +11647,17 @@
         "fileCount": "1",
         "fenKayitNo": "4613"
       }
+    },
+    {
+      "personnelName": "SERDAR ARSLAN",
+      "minutes": 120,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "fileCount": "1",
+        "fenKayitNo": "4613"
+      }
     }
   ],
   "2026-12-15": [
