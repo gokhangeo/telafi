@@ -11706,17 +11706,6 @@
         "fileCount": "1",
         "fenKayitNo": "5149"
       }
-    },
-    {
-      "personnelName": "BARIŞ YAYLAGÜL",
-      "minutes": 90,
-      "details": {
-        "fixedSlot": false,
-        "startTime": "17:00",
-        "endTime": "18:30",
-        "fileCount": "4",
-        "fenKayitNo": "5148-5153-5155-5152"
-      }
     }
   ]
 }
