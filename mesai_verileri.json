@@ -11706,6 +11706,17 @@
         "fileCount": "1",
         "fenKayitNo": "5149"
       }
+    },
+    {
+      "personnelName": "TAHA GÜRKAN",
+      "minutes": 90,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "17:00",
+        "endTime": "18:30",
+        "fileCount": "3",
+        "fenKayitNo": "5148-5152-5153"
+      }
     }
   ]
 }
