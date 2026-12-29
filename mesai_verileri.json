@@ -11892,5 +11892,18 @@
         "fenKayitNo": "4727,4729,4730"
       }
     }
+  ],
+  "2026-12-19": [
+    {
+      "personnelName": "MUSTAFA BICAK",
+      "minutes": 270,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "09:00",
+        "endTime": "13:30",
+        "fileCount": "5",
+        "fenKayitNo": "4880 ila 4884"
+      }
+    }
   ]
 }
