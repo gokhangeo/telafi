@@ -11779,5 +11779,18 @@
         "fenKayitNo": "5050-5051-5052-5053-5054-5055-5056-5057"
       }
     }
+  ],
+  "2026-10-28": [
+    {
+      "personnelName": "ÖZKAN AKBAŞ",
+      "minutes": 60,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "12:00",
+        "endTime": "13:00",
+        "fileCount": "1",
+        "fenKayitNo": "4801"
+      }
+    }
   ]
 }
