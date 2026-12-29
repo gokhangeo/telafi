@@ -11792,5 +11792,18 @@
         "fenKayitNo": "4801"
       }
     }
+  ],
+  "2026-10-29": [
+    {
+      "personnelName": "ALİ BAŞKURT",
+      "minutes": 60,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "12:00",
+        "endTime": "13:00",
+        "fileCount": "1",
+        "fenKayitNo": "4801"
+      }
+    }
   ]
 }
