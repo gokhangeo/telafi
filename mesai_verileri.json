@@ -11811,6 +11811,17 @@
         "fileCount": "8",
         "fenKayitNo": "5050-5051-5052-5053-5054-5055-5056-5057"
       }
+    },
+    {
+      "personnelName": "CANER OKAY",
+      "minutes": 180,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "17:00",
+        "endTime": "20:00",
+        "fileCount": "2",
+        "fenKayitNo": "5009-5010"
+      }
     }
   ],
   "2026-10-28": [
