@@ -11532,6 +11532,17 @@
         "fileCount": "1",
         "fenKayitNo": "4613"
       }
+    },
+    {
+      "personnelName": "SERDAR ŞAHİN",
+      "minutes": 90,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "17:00",
+        "endTime": "18:30",
+        "fileCount": "1",
+        "fenKayitNo": "2026/39 D.İş"
+      }
     }
   ],
   "2026-12-09": [
