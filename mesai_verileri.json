@@ -11604,6 +11604,17 @@
         "fileCount": "5",
         "fenKayitNo": "4741-4742-4743-4744-4745"
       }
+    },
+    {
+      "personnelName": "MEHTAP AKDOĞAN",
+      "minutes": 60,
+      "details": {
+        "fixedSlot": true,
+        "startTime": "17:00",
+        "endTime": "",
+        "fileCount": "2",
+        "fenKayitNo": "4729-4730"
+      }
     }
   ],
   "2026-12-10": [
