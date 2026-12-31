@@ -12047,6 +12047,17 @@
         "fileCount": "5",
         "fenKayitNo": "4880 ila 4884"
       }
+    },
+    {
+      "personnelName": "SITKI KIZILOLUK",
+      "minutes": 420,
+      "details": {
+        "fixedSlot": false,
+        "startTime": "09:00",
+        "endTime": "16:00",
+        "fileCount": "6",
+        "fenKayitNo": "2055 ila 2060"
+      }
     }
   ],
   "2026-12-24": [
