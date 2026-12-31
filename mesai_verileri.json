@@ -11916,6 +11916,17 @@
         "fileCount": "1",
         "fenKayitNo": "4801"
       }
+    },
+    {
+      "personnelName": "HALİL ÇETİNKAYA",
+      "minutes": 300,
+      "details": {
+        "fixedSlot": true,
+        "startTime": "17:00",
+        "endTime": "21:00",
+        "fileCount": "4",
+        "fenKayitNo": "513-2167-2168-2169"
+      }
     }
   ],
   "2026-12-29": [
